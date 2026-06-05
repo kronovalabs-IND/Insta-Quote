@@ -1,0 +1,6 @@
+{
+  "name": "InstaQuote",
+  "description": "Autonomous estimator for industrial trade services (construction, fabrication, print) that parses documents, calculates materials cost, and generates itemized B2B quotes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
